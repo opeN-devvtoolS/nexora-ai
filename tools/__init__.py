@@ -1,15 +1,18 @@
 
-from .files import list_files, read_file
+from .files import list_files, lookup_json_field, read_file
 from .ml import train_model, predict, list_models,select_model
+from .rag import answer_question
 
 
 from .csv_tools import (preview_csv,describe_csv,filter_csv,sort_csv,aggregate_csv,group_csv,correlation_csv)
+from .csv_tools import return_correlation_csv
 
 
 
 TOOLS = {
     "list_files": list_files,
     "read_file": read_file,
+    "lookup_json_field": lookup_json_field,
     "preview_csv": preview_csv,
     "describe_csv": describe_csv,
     "filter_csv": filter_csv,
@@ -17,10 +20,12 @@ TOOLS = {
     "aggregate_csv": aggregate_csv,
     "group_csv": group_csv,
     "correlation_csv": correlation_csv,
+    "return_correlation_csv": return_correlation_csv,
     "train_model": train_model,
     "predict": predict,
     "list_models": list_models,
-    "select_model" : select_model
+    "select_model": select_model,
+    "answer_question": answer_question,
 }
 
 
@@ -40,6 +45,40 @@ def tool(name, description, properties=None, required=None):
 
 
 TOOL_LIST = [
+    tool(
+        "lookup_json_field",
+        "Return a field from one JSON record selected by an exact string match, such as analyst_rating for ticker AAPL.",
+        {
+            "filename": {"type": "string"},
+            "match_field": {"type": "string"},
+            "match_value": {"type": "string"},
+            "field": {"type": "string"},
+            "records_key": {"type": ["string", "null"], "description": "Key containing the list, or omit for a root list."},
+        },
+        ["filename", "match_field", "match_value", "field"],
+    ),
+    tool(
+        "return_correlation_csv",
+        "Calculate Pearson correlation between two groups' percentage changes over matching date intervals. Use the actual column names from the CSV.",
+        {
+            "filename": {"type": "string"},
+            "date_column": {"type": "string"},
+            "group_column": {"type": "string"},
+            "value_column": {"type": "string"},
+            "group_a": {"type": "string"},
+            "group_b": {"type": "string"},
+        },
+        ["filename", "date_column", "group_column", "value_column", "group_a", "group_b"],
+    ),
+    tool(
+        "answer_question",
+        "Retrieve checked evidence for a question about TXT, Markdown, JSON, or PDF documents in input or knowledge. Returns source text and names for you to write the final answer.",
+        {
+            "question": {"type": "string"},
+            "filename": {"type": ["string", "null"], "description": "Exact document filename, or omit/use null to search all documents."}
+        },
+        ["question"]
+    ),
     tool(
         "list_files",
         "List files in the input, knowledge, and output folders."
@@ -74,7 +113,7 @@ TOOL_LIST = [
 
     tool(
         "filter_csv",
-        "Filter CSV rows using one or more conditions.",
+        "Filter CSV rows. Returns the total matching count and a page of results. Defaults to ten rows. Use limit and zero-based offset to request more.",
         {
             "filename": {"type": "string"},
             "conditions": {
@@ -89,14 +128,16 @@ TOOL_LIST = [
             "logic": {
                 "type": "string",
                 "enum": ["and", "or"]
-            }
+            },
+            "limit": {"type": "integer", "minimum": 1, "maximum": 50},
+            "offset": {"type": "integer", "minimum": 0}
         },
         ["filename", "conditions"]
     ),
 
     tool(
         "sort_csv",
-        "Sort a CSV dataset by a selected column.",
+        "Sort a CSV dataset by a selected column. Returns the total row count and the first ten sorted rows.",
         {
             "filename": {"type": "string"},
             "column": {"type": "string"},
@@ -145,7 +186,7 @@ TOOL_LIST = [
 
     tool(
         "train_model",
-        "Train and evaluate machine learning models using a CSV dataset, then save the best model.",
+        "Train ordinary supervised models using existing CSV columns and a random row holdout, then save the best model. Classification needs an existing class label. Does not create lagged features or class labels, forecast future stock movements, or perform chronological holdouts.",
         {
             "csv_path": {
                 "type": "string",

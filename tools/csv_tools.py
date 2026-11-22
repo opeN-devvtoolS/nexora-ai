@@ -20,11 +20,21 @@ def load_csv(filename):
     return df
 
 
+def format_preview(df, limit=10, offset=0):
+    shown = df.iloc[offset:offset + limit]
+    summary = f"Total result rows: {len(df)}. Showing {len(shown)}."
+    if len(shown):
+        summary += f" Result rows {offset + 1}–{offset + len(shown)}."
+    if len(shown) < len(df):
+        summary += " Preview only."
+    return summary + "\n" + shown.to_string(index=False)
+
+
 def preview_csv(filename):
 
     df = load_csv(filename)
 
-    return df.head().to_string(index=False)
+    return format_preview(df, limit=5)
 
 
 def describe_csv(filename):
@@ -67,7 +77,9 @@ def describe_csv(filename):
 
 
 
-def filter_csv(filename, conditions, logic="and"):
+def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
+    if not 1 <= limit <= 50 or offset < 0:
+        raise ValueError("Use a limit of 1–50 and a nonnegative offset.")
 
     df = load_csv(filename)
 
@@ -135,7 +147,7 @@ def filter_csv(filename, conditions, logic="and"):
 
     filtered_df = df[result]
 
-    return filtered_df.to_string(index=False)
+    return format_preview(filtered_df, limit, offset)
 
 
 def sort_csv(filename, column, ascending=True):
@@ -150,7 +162,14 @@ def sort_csv(filename, column, ascending=True):
         ascending=ascending
     )
 
-    return result.to_string(index=False)
+    return format_preview(result)
+
+
+def validate_aggregation(series, operation):
+    if operation not in {"sum", "mean", "median", "min", "max", "count"}:
+        raise ValueError("Unsupported operation")
+    if operation != "count" and not pd.api.types.is_numeric_dtype(series):
+        raise ValueError("Operation requires a numerical column")
 
 
 def aggregate_csv(filename, column, operation):
@@ -160,33 +179,8 @@ def aggregate_csv(filename, column, operation):
     if column not in df.columns:
         raise ValueError("Column not found")
 
-    if operation not in ["sum", "mean", "median", "min", "max", "count"]:
-        raise ValueError("Unsupported operation")
-
-    if operation != "count":
-
-        if not pd.api.types.is_numeric_dtype(df[column]):
-            raise ValueError("Operation requires a numerical column")
-
-    if operation == "sum":
-        result = df[column].sum()
-
-    elif operation == "mean":
-        result = df[column].mean()
-
-    elif operation == "median":
-        result = df[column].median()
-
-    elif operation == "min":
-        result = df[column].min()
-
-    elif operation == "max":
-        result = df[column].max()
-
-    else:
-        result = df[column].count()
-
-    return str(result)
+    validate_aggregation(df[column], operation)
+    return str(df[column].agg(operation))
 
 
 
@@ -200,13 +194,7 @@ def group_csv(filename, group_column, value_column, operation):
     if value_column not in df.columns:
         raise ValueError("Value column not found")
 
-    if operation not in ["sum", "mean", "median", "min", "max", "count"]:
-        raise ValueError("Unsupported operation")
-
-    if operation != "count":
-
-        if not pd.api.types.is_numeric_dtype(df[value_column]):
-            raise ValueError("Operation requires a numerical column")
+    validate_aggregation(df[value_column], operation)
 
     grouped = df.groupby(group_column, dropna=False)[value_column]
 
@@ -227,5 +215,40 @@ def correlation_csv(filename):
     result = numeric_df.corr()
 
     return result.round(3).to_string()
+
+
+def return_correlation_csv(filename, date_column, group_column, value_column, group_a, group_b):
+    """Correlate percentage changes for two groups over matching intervals."""
+    df = load_csv(filename)
+    columns = [date_column, group_column, value_column]
+    if len(set(columns)) != 3 or not set(columns).issubset(df.columns):
+        raise ValueError("Choose three distinct existing date, group, and value columns.")
+
+    groups = [group.strip().casefold() for group in (group_a, group_b)]
+    if groups[0] == groups[1]:
+        raise ValueError("Choose two different groups.")
+    labels = df[group_column].astype("string").str.strip().str.casefold()
+    returns = []
+    for group in groups:
+        dates = pd.to_datetime(df.loc[labels == group, date_column], errors="raise")
+        values = pd.to_numeric(df.loc[labels == group, value_column], errors="raise")
+        if dates.isna().any() or dates.duplicated().any():
+            raise ValueError("Each selected group must have unique, nonmissing dates.")
+        series = pd.Series(values.to_numpy(dtype=float, na_value=float("nan")), index=dates).sort_index()
+        intervals = pd.DataFrame({
+            "previous_date": series.index.to_series().shift(),
+            "change": series.pct_change(fill_method=None),
+        }).replace([float("inf"), float("-inf")], float("nan")).dropna()
+        returns.append(intervals.set_index("previous_date", append=True)["change"])
+
+    matched = pd.concat(returns, axis=1, join="inner")
+    if len(matched) < 3 or (matched.nunique() < 2).any():
+        raise ValueError("Need at least three matching returns and variation in both groups.")
+    return {
+        "groups": [group_a, group_b],
+        "value_column": value_column,
+        "pearson_return_correlation": float(matched.iloc[:, 0].corr(matched.iloc[:, 1])),
+        "matched_returns": len(matched),
+    }
 
 
