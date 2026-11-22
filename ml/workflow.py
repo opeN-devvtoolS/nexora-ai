@@ -1,7 +1,6 @@
 from pathlib import Path
 
 import joblib
-from ml.analysis import analyze_dataframe
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.impute import SimpleImputer
@@ -141,18 +140,3 @@ def predict_with_saved_model(path, input_data):
     saved = load_model(path)
     prepared = saved["preprocessor"].transform(input_data)
     return saved["model"].predict(prepared)
-
-
-def prepare_data(df, target_column, problem_type, feature_columns=None):
-    """Keep the existing preprocessing example working."""
-    X_train, X_test, y_train, y_test, _ = analyze_dataframe(
-        df, target_column, problem_type, feature_columns
-    )
-    preprocessor = create_preprocessor(X_train)
-    return (
-        preprocessor.fit_transform(X_train),
-        preprocessor.transform(X_test),
-        y_train,
-        y_test,
-        preprocessor,
-    )
