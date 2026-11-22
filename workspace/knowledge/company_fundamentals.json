@@ -1,0 +1,176 @@
+{
+  "as_of": "2025-12-31",
+  "note": "Synthetic data for testing",
+  "companies": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "market_cap_usd": 2900000000000.0,
+      "pe_ratio": 31.2,
+      "eps_ttm": 6.4,
+      "dividend_yield_pct": 0.5,
+      "beta": 1.2,
+      "headquarters": "Cupertino, CA",
+      "quarterly_results": [
+        {
+          "quarter": "2025-Q1",
+          "revenue_bn": 79.54,
+          "eps": 1.55
+        },
+        {
+          "quarter": "2025-Q2",
+          "revenue_bn": 21.78,
+          "eps": 1.75
+        },
+        {
+          "quarter": "2025-Q3",
+          "revenue_bn": 35.46,
+          "eps": 1.52
+        },
+        {
+          "quarter": "2025-Q4",
+          "revenue_bn": 67.12,
+          "eps": 1.41
+        }
+      ],
+      "analyst_rating": "Buy"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "sector": "Technology",
+      "market_cap_usd": 3100000000000.0,
+      "pe_ratio": 35.8,
+      "eps_ttm": 11.6,
+      "dividend_yield_pct": 0.7,
+      "beta": 0.9,
+      "headquarters": "Redmond, WA",
+      "quarterly_results": [
+        {
+          "quarter": "2025-Q1",
+          "revenue_bn": 21.93,
+          "eps": 3.26
+        },
+        {
+          "quarter": "2025-Q2",
+          "revenue_bn": 43.35,
+          "eps": 3.04
+        },
+        {
+          "quarter": "2025-Q3",
+          "revenue_bn": 94.19,
+          "eps": 3.05
+        },
+        {
+          "quarter": "2025-Q4",
+          "revenue_bn": 59.38,
+          "eps": 2.92
+        }
+      ],
+      "analyst_rating": "Buy"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Automotive",
+      "market_cap_usd": 800000000000.0,
+      "pe_ratio": 72.4,
+      "eps_ttm": 3.5,
+      "dividend_yield_pct": 0,
+      "beta": 2.1,
+      "headquarters": "Austin, TX",
+      "quarterly_results": [
+        {
+          "quarter": "2025-Q1",
+          "revenue_bn": 48.27,
+          "eps": 0.9
+        },
+        {
+          "quarter": "2025-Q2",
+          "revenue_bn": 91.91,
+          "eps": 0.95
+        },
+        {
+          "quarter": "2025-Q3",
+          "revenue_bn": 51.82,
+          "eps": 0.83
+        },
+        {
+          "quarter": "2025-Q4",
+          "revenue_bn": 86.26,
+          "eps": 0.78
+        }
+      ],
+      "analyst_rating": "Strong Buy"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "market_cap_usd": 620000000000.0,
+      "pe_ratio": 12.1,
+      "eps_ttm": 17.3,
+      "dividend_yield_pct": 2.2,
+      "beta": 1.1,
+      "headquarters": "New York, NY",
+      "quarterly_results": [
+        {
+          "quarter": "2025-Q1",
+          "revenue_bn": 42.55,
+          "eps": 4.6
+        },
+        {
+          "quarter": "2025-Q2",
+          "revenue_bn": 48.06,
+          "eps": 4.3
+        },
+        {
+          "quarter": "2025-Q3",
+          "revenue_bn": 41.92,
+          "eps": 4.77
+        },
+        {
+          "quarter": "2025-Q4",
+          "revenue_bn": 43.68,
+          "eps": 4.09
+        }
+      ],
+      "analyst_rating": "Strong Buy"
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "sector": "Energy",
+      "market_cap_usd": 450000000000.0,
+      "pe_ratio": 13.5,
+      "eps_ttm": 8.0,
+      "dividend_yield_pct": 3.4,
+      "beta": 0.8,
+      "headquarters": "Spring, TX",
+      "quarterly_results": [
+        {
+          "quarter": "2025-Q1",
+          "revenue_bn": 58.25,
+          "eps": 1.96
+        },
+        {
+          "quarter": "2025-Q2",
+          "revenue_bn": 71.23,
+          "eps": 1.78
+        },
+        {
+          "quarter": "2025-Q3",
+          "revenue_bn": 52.68,
+          "eps": 2.24
+        },
+        {
+          "quarter": "2025-Q4",
+          "revenue_bn": 22.7,
+          "eps": 1.97
+        }
+      ],
+      "analyst_rating": "Hold"
+    }
+  ]
+}

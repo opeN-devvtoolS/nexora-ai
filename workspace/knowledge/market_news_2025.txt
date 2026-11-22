@@ -1,0 +1,43 @@
+MARKET NEWS LOG 2025 (synthetic)
+========================================
+
+[2025-01-15] Ticker: AAPL | Sentiment: positive
+Apple reports record holiday iPhone sales, services revenue up 14%.
+
+[2025-02-10] Ticker: TSLA | Sentiment: negative
+Tesla recalls 120,000 vehicles over software fault; shares slide.
+
+[2025-03-05] Ticker: MSFT | Sentiment: positive
+Microsoft announces $10B AI datacenter expansion.
+
+[2025-03-28] Ticker: XOM | Sentiment: neutral
+Exxon holds dividend steady as crude trades sideways.
+
+[2025-04-09] Ticker: JPM | Sentiment: positive
+JPMorgan beats Q1 earnings estimates on strong trading revenue.
+
+[2025-05-14] Ticker: TSLA | Sentiment: positive
+Tesla unveils new low-cost model, preorders exceed expectations.
+
+[2025-06-18] Ticker: Fed | Sentiment: negative
+Federal Reserve signals rates will stay higher for longer; markets dip.
+
+[2025-07-22] Ticker: AAPL | Sentiment: negative
+Apple faces antitrust fine in the EU over App Store rules.
+
+[2025-08-06] Ticker: XOM | Sentiment: positive
+Oil jumps 6% on supply cuts; Exxon rallies.
+
+[2025-09-17] Ticker: Fed | Sentiment: positive
+Federal Reserve cuts rates by 25 basis points; equities rally.
+
+[2025-10-21] Ticker: MSFT | Sentiment: positive
+Microsoft cloud growth accelerates to 31% year over year.
+
+[2025-11-12] Ticker: JPM | Sentiment: negative
+JPMorgan warns of rising consumer credit losses.
+
+[2025-12-03] Ticker: TSLA | Sentiment: negative
+Tesla CEO sells $1.2B of shares; stock volatility rises.
+
+Analyst note: Technology led the market in H1; energy and financials were stronger in H2.
