@@ -101,7 +101,8 @@ def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
             mask = df[column].astype("string").str.contains(
                 str(value),
                 case=False,
-                na=False
+                na=False,
+                regex=False
             )
 
         elif operator in ["==", "!=", ">", ">=", "<", "<="]:

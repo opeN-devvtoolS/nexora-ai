@@ -1,5 +1,3 @@
-"""Agent-facing tools for training, selecting, and using models."""
-
 from pathlib import Path
 
 import pandas as pd

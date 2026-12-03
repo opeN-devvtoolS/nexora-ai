@@ -46,21 +46,21 @@ def load_documents():
 
 def make_chunks(documents):
     """Split text by words, keeping a little overlap between chunks."""
-    if config.CHUNK_WORDS <= config.CHUNK_OVERLAP or config.CHUNK_OVERLAP < 0:
-        raise ValueError("CHUNK_WORDS must be greater than CHUNK_OVERLAP")
+    if config.CHUNK_SIZE <= config.CHUNK_OVERLAP or config.CHUNK_OVERLAP < 0:
+        raise ValueError("CHUNK_SIZE must be greater than CHUNK_OVERLAP")
     chunks = []
-    step = config.CHUNK_WORDS - config.CHUNK_OVERLAP
+    step = config.CHUNK_SIZE - config.CHUNK_OVERLAP
     for document in documents:
         words = document["text"].split()
         for start in range(0, len(words), step):
-            part = words[start:start + config.CHUNK_WORDS]
+            part = words[start:start + config.CHUNK_SIZE]
             if not part:
                 break
             chunks.append({
                 "source": document["source"],
                 "text": " ".join(part),
             })
-            if start + config.CHUNK_WORDS >= len(words):
+            if start + config.CHUNK_SIZE >= len(words):
                 break
     return chunks
 
@@ -89,13 +89,13 @@ def build_index():
     signature = {
         "files": {doc["source"]: doc["hash"] for doc in documents},
         "model": config.EMBEDDING_MODEL,
-        "chunk_words": config.CHUNK_WORDS,
+        "chunk_words": config.CHUNK_SIZE,
         "chunk_overlap": config.CHUNK_OVERLAP,
     }
-    if config.INDEX_PATH.is_file() and config.METADATA_PATH.is_file():
+    if config.FAISS_INDEX_PATH.is_file() and config.METADATA_PATH.is_file():
         metadata = joblib.load(config.METADATA_PATH)
         if metadata.get("signature") == signature:
-            index = faiss.read_index(str(config.INDEX_PATH))
+            index = faiss.read_index(str(config.FAISS_INDEX_PATH))
             if index.ntotal == len(metadata["chunks"]):
                 return index, metadata["chunks"]
 
@@ -103,8 +103,8 @@ def build_index():
     vectors = embed_texts([chunk["text"] for chunk in chunks])
     index = faiss.IndexFlatIP(vectors.shape[1])
     index.add(vectors)
-    config.RAG_DIR.mkdir(parents=True, exist_ok=True)
-    faiss.write_index(index, str(config.INDEX_PATH))
+    config.RAG_STORAGE_DIR.mkdir(parents=True, exist_ok=True)
+    faiss.write_index(index, str(config.FAISS_INDEX_PATH))
     joblib.dump({"signature": signature, "chunks": chunks}, config.METADATA_PATH)
     return index, chunks
 
@@ -140,16 +140,16 @@ def get_client(client=None):
     if client is not None:
         return client
     if _llm_client is None:
-        api_key = os.getenv(config.LLM_KEY_ENV)
+        api_key = os.getenv(config.GROQ_API_KEY_ENV)
         if not api_key:
-            raise ValueError(f"{config.LLM_KEY_ENV} is missing")
-        _llm_client = OpenAI(api_key=api_key, base_url=config.LLM_BASE_URL)
+            raise ValueError(f"{config.GROQ_API_KEY_ENV} is missing")
+        _llm_client = OpenAI(api_key=api_key, base_url=config.GROQ_BASE_URL)
     return _llm_client
 
 
 def ask_model(prompt, client=None):
     response = get_client(client).chat.completions.create(
-        model=config.LLM_MODEL,
+        model=config.GROQ_MODEL,
         messages=[{"role": "user", "content": prompt}],
         temperature=0,
     )
@@ -175,12 +175,12 @@ def judge_relevance(question, results, client=None):
     try:
         labels = json.loads(match.group() if match else reply)["labels"]
     except (ValueError, KeyError, TypeError) as exc:
-        raise ValueError("Gemini did not return valid relevance labels") from exc
+        raise ValueError("Groq did not return valid relevance labels") from exc
     valid = {"relevant", "partial", "irrelevant"}
     if not isinstance(labels, list) or len(labels) != len(results) or any(
         not isinstance(label, str) or label not in valid for label in labels
     ):
-        raise ValueError("Gemini returned incomplete relevance labels")
+        raise ValueError("Groq returned incomplete relevance labels")
     return [{**item, "relevance": label} for item, label in zip(results, labels)]
 
 
@@ -199,7 +199,7 @@ def rewrite_question(question, results, client=None):
 
 def evidence_from_chunks(results):
     """Return source text for the main agent to answer from, without another API call."""
-    selected = results[:config.ANSWER_CHUNKS]
+    selected = results[:config.MAX_CONTEXT_CHUNKS]
     evidence = "\n\n".join(
         f"[Source: {item['source']} | Relevance: {item['relevance']}]\n{item['text']}"
         for item in selected

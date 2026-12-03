@@ -12,7 +12,7 @@ def list_files():
 
         folder_path = WORKSPACE / folder
 
-        files = os.listdir(folder_path)
+        files = os.listdir(folder_path) if folder_path.is_dir() else []
 
         result += folder + ": " + str(files) + "\n"
 

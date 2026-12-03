@@ -1,19 +1,32 @@
-"""Small set of settings for document search."""
+
+import os
 
 from tools.paths import WORKSPACE
 
 
-SUPPORTED_EXTENSIONS = {".txt", ".md", ".json", ".pdf"}
-EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
-LLM_MODEL = "gemini-3.1-flash-lite"
-LLM_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
-LLM_KEY_ENV = "GEMINI_API_KEY"
+SUPPORTED_EXTENSIONS = [".txt", ".json", ".md", ".pdf"]
 
-CHUNK_WORDS = 180
-CHUNK_OVERLAP = 30
-RETRIEVAL_CANDIDATES = 5
-ANSWER_CHUNKS = 4
+CHUNK_SIZE = 500
+CHUNK_OVERLAP = 80
 
-RAG_DIR = WORKSPACE / "output" / "rag"
-INDEX_PATH = RAG_DIR / "index.faiss"
-METADATA_PATH = RAG_DIR / "metadata.joblib"
+EMBEDDING_MODEL = "all-MiniLM-L6-v2"
+EMBEDDING_BATCH_SIZE = 32
+
+TOP_K = 5
+RETRIEVAL_CANDIDATES = 15
+
+RELEVANCE_THRESHOLD = 0.65
+MIN_RELEVANT_CHUNKS = 1
+MAX_CORRECTION_ATTEMPTS = 2
+
+RAG_STORAGE_DIR = WORKSPACE / "output" / "rag"
+
+FAISS_INDEX_PATH = RAG_STORAGE_DIR / "vector_store.faiss"
+METADATA_PATH = RAG_STORAGE_DIR / "vector_metadata.joblib"
+
+GROQ_API_KEY_ENV = "GROQ_API_KEY"
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+
+MAX_CONTEXT_CHUNKS = 5
+MAX_CONTEXT_CHARACTERS = 18000
