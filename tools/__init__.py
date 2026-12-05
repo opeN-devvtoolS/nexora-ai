@@ -44,10 +44,29 @@ def tool(name, description, properties=None, required=None):
     }
 
 
+FILTER_PARAMETERS = {
+    "conditions": {
+        "minItems": 1,
+        "description": "Each condition is [column, operator, value]. Use ==, !=, contains, >, >=, <, or <=. For date ranges use ISO bounds and an exclusive next-day or next-month end for timestamps.",
+        "type": "array",
+        "items": {
+            "type": "array",
+            "items": {"type": "string"},
+            "minItems": 3,
+            "maxItems": 3
+        }
+    },
+    "logic": {
+        "type": "string",
+        "enum": ["and", "or"]
+    },
+}
+
+
 TOOL_LIST = [
     tool(
         "lookup_json_field",
-        "Return a field from one JSON record selected by an exact string match, such as analyst_rating for ticker AAPL.",
+        "Return an exact field such as supplier or regular price from one JSON record selected by an exact string match. Use this for catalog facts instead of document search.",
         {
             "filename": {"type": "string"},
             "match_field": {"type": "string"},
@@ -72,7 +91,7 @@ TOOL_LIST = [
     ),
     tool(
         "answer_question",
-        "Retrieve checked evidence for a question about TXT, Markdown, JSON, or PDF documents in input or knowledge. Returns source text and names for you to write the final answer.",
+        "Retrieve evidence for questions about policies, explanations, or incidents in TXT, Markdown, JSON, or PDF documents. For exact JSON fields use lookup_json_field, and for recorded CSV values use CSV tools.",
         {
             "question": {"type": "string"},
             "filename": {"type": ["string", "null"], "description": "Exact document filename, or omit/use null to search all documents."}
@@ -116,19 +135,7 @@ TOOL_LIST = [
         "Filter CSV rows. Returns the total matching count and a page of results. Defaults to ten rows. Use limit and zero-based offset to request more.",
         {
             "filename": {"type": "string"},
-            "conditions": {
-                "type": "array",
-                "items": {
-                    "type": "array",
-                    "items": {"type": "string"},
-                    "minItems": 3,
-                    "maxItems": 3
-                }
-            },
-            "logic": {
-                "type": "string",
-                "enum": ["and", "or"]
-            },
+            **FILTER_PARAMETERS,
             "limit": {"type": "integer", "minimum": 1, "maximum": 50},
             "offset": {"type": "integer", "minimum": 0}
         },
@@ -152,6 +159,7 @@ TOOL_LIST = [
         {
             "filename": {"type": "string"},
             "column": {"type": "string"},
+            **FILTER_PARAMETERS,
             "operation": {
                 "type": "string",
                 "enum": ["sum", "mean", "median", "min", "max", "count"]
@@ -167,6 +175,7 @@ TOOL_LIST = [
             "filename": {"type": "string"},
             "group_column": {"type": "string"},
             "value_column": {"type": "string"},
+            **FILTER_PARAMETERS,
             "operation": {
                 "type": "string",
                 "enum": ["sum", "mean", "median", "min", "max", "count"]
@@ -186,7 +195,7 @@ TOOL_LIST = [
 
     tool(
         "train_model",
-        "Train ordinary supervised models using existing CSV columns and a random row holdout, then save the best model. Classification needs an existing class label. Does not create lagged features or class labels, forecast future stock movements, or perform chronological holdouts.",
+        "Train ordinary supervised models using existing CSV columns and a random row holdout, then save the best model. Classification needs an existing class label. Does not create lagged features or class labels, perform time-series forecasting, or use chronological holdouts.",
         {
             "csv_path": {
                 "type": "string",
@@ -197,11 +206,14 @@ TOOL_LIST = [
                 "enum": ["classification", "regression"]
             },
             "feature_columns": {
+                "description": "Explicit inputs available when making a prediction.",
+                "minItems": 1,
+                "uniqueItems": True,
                 "type": "array",
                 "items": {"type": "string"}
             }
         },
-        ["csv_path", "target_column", "problem_type"]
+        ["csv_path", "target_column", "problem_type", "feature_columns"]
     ),
 
     tool(

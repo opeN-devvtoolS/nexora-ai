@@ -12,11 +12,10 @@ def analyze_dataframe(df, target_column, problem_type, feature_columns=None):
         raise ValueError("Problem type must be classification or regression")
 
     df = df.dropna(subset=[target_column]).copy()
-    if feature_columns is None:
-        feature_columns = [column for column in df.columns if column != target_column]
-
-    if not feature_columns:
-        raise ValueError("No feature columns selected")
+    if not isinstance(feature_columns, list) or not feature_columns or not all(isinstance(col, str) for col in feature_columns):
+        raise ValueError("Provide a nonempty list of feature columns available at prediction time.")
+    if len(set(feature_columns)) != len(feature_columns):
+        raise ValueError("Feature columns must be unique.")
     if target_column in feature_columns:
         raise ValueError("The target cannot also be an input feature")
 

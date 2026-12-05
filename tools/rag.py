@@ -140,16 +140,16 @@ def get_client(client=None):
     if client is not None:
         return client
     if _llm_client is None:
-        api_key = os.getenv(config.GROQ_API_KEY_ENV)
+        api_key = os.getenv(config.API_KEY_ENV)
         if not api_key:
-            raise ValueError(f"{config.GROQ_API_KEY_ENV} is missing")
-        _llm_client = OpenAI(api_key=api_key, base_url=config.GROQ_BASE_URL)
+            raise ValueError(f"{config.API_KEY_ENV} is missing")
+        _llm_client = OpenAI(api_key=api_key, base_url=config.BASE_URL, max_retries=0)
     return _llm_client
 
 
 def ask_model(prompt, client=None):
     response = get_client(client).chat.completions.create(
-        model=config.GROQ_MODEL,
+        model=config.MODEL,
         messages=[{"role": "user", "content": prompt}],
         temperature=0,
     )
@@ -158,6 +158,18 @@ def ask_model(prompt, client=None):
 
 def judge_relevance(question, results, client=None):
     """Ask the model to label each result as relevant, partial, or irrelevant."""
+    results = results[:config.MAX_CONTEXT_CHUNKS]
+    remaining = config.PASSAGE_BYTE_BUDGET
+    excerpts = []
+    for i, item in enumerate(results):
+        allowance = remaining // (len(results) - i)
+        raw = item["text"].encode("utf-8")
+        passage = item["text"]
+        if len(raw) > allowance:
+            passage = raw[:allowance].decode("utf-8", errors="ignore").rsplit(" ", 1)[0]
+        remaining -= len(passage.encode("utf-8"))
+        excerpts.append({**item, "text": passage})
+    results = excerpts
     evidence = "\n\n".join(
         f"{i}. {item['source']}: {item['text']}"
         for i, item in enumerate(results)
@@ -175,12 +187,12 @@ def judge_relevance(question, results, client=None):
     try:
         labels = json.loads(match.group() if match else reply)["labels"]
     except (ValueError, KeyError, TypeError) as exc:
-        raise ValueError("Groq did not return valid relevance labels") from exc
+        raise ValueError("Gemini did not return valid relevance labels") from exc
     valid = {"relevant", "partial", "irrelevant"}
     if not isinstance(labels, list) or len(labels) != len(results) or any(
         not isinstance(label, str) or label not in valid for label in labels
     ):
-        raise ValueError("Groq returned incomplete relevance labels")
+        raise ValueError("Gemini returned incomplete relevance labels")
     return [{**item, "relevance": label} for item, label in zip(results, labels)]
 
 

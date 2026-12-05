@@ -6,27 +6,24 @@ from tools.paths import WORKSPACE
 
 SUPPORTED_EXTENSIONS = [".txt", ".json", ".md", ".pdf"]
 
-CHUNK_SIZE = 500
-CHUNK_OVERLAP = 80
+CHUNK_SIZE = 250
+CHUNK_OVERLAP = 50
 
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 EMBEDDING_BATCH_SIZE = 32
 
-TOP_K = 5
 RETRIEVAL_CANDIDATES = 15
 
-RELEVANCE_THRESHOLD = 0.65
-MIN_RELEVANT_CHUNKS = 1
-MAX_CORRECTION_ATTEMPTS = 2
 
 RAG_STORAGE_DIR = WORKSPACE / "output" / "rag"
 
 FAISS_INDEX_PATH = RAG_STORAGE_DIR / "vector_store.faiss"
 METADATA_PATH = RAG_STORAGE_DIR / "vector_metadata.joblib"
 
-GROQ_API_KEY_ENV = "GROQ_API_KEY"
-GROQ_BASE_URL = "https://api.groq.com/openai/v1"
-GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+API_KEY_ENV = "GEMINI_API_KEY"
+BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
-MAX_CONTEXT_CHUNKS = 5
-MAX_CONTEXT_CHARACTERS = 18000
+MAX_CONTEXT_CHUNKS = 3
+# Approximate 1,000 tokens of English passage text, independent of corpus size.
+PASSAGE_BYTE_BUDGET = 4000

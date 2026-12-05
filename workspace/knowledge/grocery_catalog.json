@@ -1,0 +1,114 @@
+{
+  "store": "Maple Corner Grocery",
+  "currency": "PKR",
+  "products": [
+    {
+      "sku": "DAI-001",
+      "product_name": "Whole Milk 1L",
+      "category": "Dairy",
+      "supplier": "Crescent Dairy",
+      "regular_price_pkr": 290,
+      "reorder_point": 18,
+      "target_stock": 70
+    },
+    {
+      "sku": "DAI-002",
+      "product_name": "Plain Yogurt 500g",
+      "category": "Dairy",
+      "supplier": "Crescent Dairy",
+      "regular_price_pkr": 230,
+      "reorder_point": 12,
+      "target_stock": 50
+    },
+    {
+      "sku": "DAI-003",
+      "product_name": "Cheddar Cheese 200g",
+      "category": "Dairy",
+      "supplier": "Hilltop Dairy",
+      "regular_price_pkr": 460,
+      "reorder_point": 8,
+      "target_stock": 34
+    },
+    {
+      "sku": "BAK-001",
+      "product_name": "White Bread 500g",
+      "category": "Bakery",
+      "supplier": "Sunrise Bakery",
+      "regular_price_pkr": 180,
+      "reorder_point": 15,
+      "target_stock": 65
+    },
+    {
+      "sku": "BAK-002",
+      "product_name": "Whole Wheat Bread 500g",
+      "category": "Bakery",
+      "supplier": "Sunrise Bakery",
+      "regular_price_pkr": 220,
+      "reorder_point": 12,
+      "target_stock": 56
+    },
+    {
+      "sku": "BAK-003",
+      "product_name": "Burger Buns 6 Pack",
+      "category": "Bakery",
+      "supplier": "City Oven",
+      "regular_price_pkr": 260,
+      "reorder_point": 9,
+      "target_stock": 40
+    },
+    {
+      "sku": "PRO-001",
+      "product_name": "Bananas 1kg",
+      "category": "Produce",
+      "supplier": "Green Valley Farms",
+      "regular_price_pkr": 300,
+      "reorder_point": 14,
+      "target_stock": 68
+    },
+    {
+      "sku": "PRO-002",
+      "product_name": "Tomatoes 1kg",
+      "category": "Produce",
+      "supplier": "Green Valley Farms",
+      "regular_price_pkr": 200,
+      "reorder_point": 16,
+      "target_stock": 73
+    },
+    {
+      "sku": "PRO-003",
+      "product_name": "Potatoes 1kg",
+      "category": "Produce",
+      "supplier": "Riverbend Growers",
+      "regular_price_pkr": 130,
+      "reorder_point": 18,
+      "target_stock": 85
+    },
+    {
+      "sku": "PAN-001",
+      "product_name": "Basmati Rice 1kg",
+      "category": "Pantry",
+      "supplier": "Millstone Foods",
+      "regular_price_pkr": 390,
+      "reorder_point": 10,
+      "target_stock": 47
+    },
+    {
+      "sku": "PAN-002",
+      "product_name": "Red Lentils 500g",
+      "category": "Pantry",
+      "supplier": "Millstone Foods",
+      "regular_price_pkr": 240,
+      "reorder_point": 10,
+      "target_stock": 44
+    },
+    {
+      "sku": "PAN-003",
+      "product_name": "Cooking Oil 1L",
+      "category": "Pantry",
+      "supplier": "Golden Press",
+      "regular_price_pkr": 520,
+      "reorder_point": 11,
+      "target_stock": 53
+    }
+  ]
+}

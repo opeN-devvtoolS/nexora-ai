@@ -77,15 +77,12 @@ def describe_csv(filename):
 
 
 
-def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
-    if not 1 <= limit <= 50 or offset < 0:
-        raise ValueError("Use a limit of 1–50 and a nonnegative offset.")
-
-    df = load_csv(filename)
-
+def apply_conditions(df, conditions, logic):
     if logic.lower() not in ["and", "or"]:
         raise ValueError("Logic must be and or or")
 
+    if conditions is None:
+        return df
     if not conditions:
         raise ValueError("At least one condition is required")
 
@@ -109,15 +106,14 @@ def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
 
             series = df[column]
 
-            if operator in [">", ">=", "<", "<="]:
-
-                if not pd.api.types.is_numeric_dtype(series):
-                    raise ValueError("Comparison requires a numerical column")
-
+            if pd.api.types.is_numeric_dtype(series):
                 value = float(value)
-
-            elif pd.api.types.is_numeric_dtype(series):
-                value = float(value)
+            elif operator in [">", ">=", "<", "<="]:
+                try:
+                    value = pd.to_datetime(value, format="ISO8601", utc=True, errors="raise")
+                    series = pd.to_datetime(series, utc=True, errors="raise")
+                except (TypeError, ValueError) as error:
+                    raise ValueError("Range filters need numbers or a date column with an ISO date bound.") from error
 
             if operator == "==":
                 mask = series == value
@@ -146,9 +142,15 @@ def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
         else:
             result = result | mask
 
-    filtered_df = df[result]
+    return df[result]
 
-    return format_preview(filtered_df, limit, offset)
+
+def filter_csv(filename, conditions, logic="and", limit=10, offset=0):
+    if not 1 <= limit <= 50 or offset < 0:
+        raise ValueError("Use a limit of 1–50 and a nonnegative offset.")
+    if not conditions:
+        raise ValueError("At least one condition is required")
+    return format_preview(apply_conditions(load_csv(filename), conditions, logic), limit, offset)
 
 
 def sort_csv(filename, column, ascending=True):
@@ -173,21 +175,23 @@ def validate_aggregation(series, operation):
         raise ValueError("Operation requires a numerical column")
 
 
-def aggregate_csv(filename, column, operation):
+def aggregate_csv(filename, column, operation, conditions=None, logic="and"):
 
-    df = load_csv(filename)
+    df = apply_conditions(load_csv(filename), conditions, logic)
 
     if column not in df.columns:
         raise ValueError("Column not found")
 
     validate_aggregation(df[column], operation)
+    if df.empty and operation != "count":
+        return "No matching rows."
     return str(df[column].agg(operation))
 
 
 
-def group_csv(filename, group_column, value_column, operation):
+def group_csv(filename, group_column, value_column, operation, conditions=None, logic="and"):
 
-    df = load_csv(filename)
+    df = apply_conditions(load_csv(filename), conditions, logic)
 
     if group_column not in df.columns:
         raise ValueError("Group column not found")
@@ -196,6 +200,8 @@ def group_csv(filename, group_column, value_column, operation):
         raise ValueError("Value column not found")
 
     validate_aggregation(df[value_column], operation)
+    if df.empty:
+        return "No matching rows."
 
     grouped = df.groupby(group_column, dropna=False)[value_column]
 

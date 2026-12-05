@@ -1,0 +1,721 @@
+date,sku,product_name,category,day_type,promotion,selling_price_pkr,opening_stock,received_units,units_sold,closing_stock,revenue_pkr,reorder_point,restock_status
+2025-08-01,DAI-001,Whole Milk 1L,Dairy,weekday,yes,261,59,0,36,23,9396,18,ok
+2025-08-01,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,43,0,9,34,2070,12,ok
+2025-08-01,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,30,0,7,23,3220,8,ok
+2025-08-01,BAK-001,White Bread 500g,Bakery,weekday,no,180,55,10,23,42,4140,15,ok
+2025-08-01,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,48,0,14,34,3080,12,ok
+2025-08-01,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,35,0,12,23,3120,9,ok
+2025-08-01,PRO-001,Bananas 1kg,Produce,weekday,no,300,58,0,25,33,7500,14,ok
+2025-08-01,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,62,0,28,34,5600,16,ok
+2025-08-01,PRO-003,Potatoes 1kg,Produce,weekday,no,130,73,0,22,51,2860,18,ok
+2025-08-01,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,41,0,17,24,6630,10,ok
+2025-08-01,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,39,5,13,31,3120,10,ok
+2025-08-01,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,46,0,15,31,7800,11,ok
+2025-08-02,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,23,0,23,0,6670,18,restock
+2025-08-02,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,34,0,22,12,5060,12,restock
+2025-08-02,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,23,11,14,20,6440,8,ok
+2025-08-02,BAK-001,White Bread 500g,Bakery,weekend,no,180,42,0,30,12,5400,15,restock
+2025-08-02,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,34,0,24,10,5280,12,restock
+2025-08-02,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,23,0,17,6,4420,9,restock
+2025-08-02,PRO-001,Bananas 1kg,Produce,weekend,no,300,33,0,27,6,8100,14,restock
+2025-08-02,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,34,0,27,7,5400,16,restock
+2025-08-02,PRO-003,Potatoes 1kg,Produce,weekend,no,130,51,0,28,23,3640,18,ok
+2025-08-02,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,24,23,16,31,6240,10,ok
+2025-08-02,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,31,0,13,18,3120,10,ok
+2025-08-02,PAN-003,Cooking Oil 1L,Pantry,weekend,yes,468,31,0,29,2,13572,11,restock
+2025-08-03,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,0,70,34,36,9860,18,ok
+2025-08-03,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,12,38,20,30,4600,12,ok
+2025-08-03,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,20,0,8,12,3680,8,ok
+2025-08-03,BAK-001,White Bread 500g,Bakery,weekend,no,180,12,0,12,0,2160,15,restock
+2025-08-03,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,10,0,10,0,2200,12,restock
+2025-08-03,BAK-003,Burger Buns 6 Pack,Bakery,weekend,yes,234,6,34,19,21,4446,9,ok
+2025-08-03,PRO-001,Bananas 1kg,Produce,weekend,no,300,6,62,28,40,8400,14,ok
+2025-08-03,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,7,66,31,42,6200,16,ok
+2025-08-03,PRO-003,Potatoes 1kg,Produce,weekend,no,130,23,62,31,54,4030,18,ok
+2025-08-03,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,31,0,12,19,4680,10,ok
+2025-08-03,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,18,0,15,3,3600,10,restock
+2025-08-03,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,2,51,23,30,11960,11,ok
+2025-08-04,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,36,34,19,51,5510,18,ok
+2025-08-04,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,30,0,14,16,3220,12,ok
+2025-08-04,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,12,0,6,6,2760,8,restock
+2025-08-04,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,21,44,3780,15,ok
+2025-08-04,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,14,42,3080,12,ok
+2025-08-04,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,21,0,12,9,3120,9,restock
+2025-08-04,PRO-001,Bananas 1kg,Produce,weekday,no,300,40,0,23,17,6900,14,ok
+2025-08-04,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,42,31,26,47,5200,16,ok
+2025-08-04,PRO-003,Potatoes 1kg,Produce,weekday,no,130,54,0,25,29,3250,18,ok
+2025-08-04,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,19,0,10,9,3900,10,restock
+2025-08-04,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,3,0,3,0,720,10,restock
+2025-08-04,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,30,0,14,16,7280,11,ok
+2025-08-05,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,51,0,18,33,5220,18,ok
+2025-08-05,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,16,0,11,5,2530,12,restock
+2025-08-05,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,6,0,6,0,2760,8,restock
+2025-08-05,BAK-001,White Bread 500g,Bakery,weekday,no,180,44,0,19,25,3420,15,ok
+2025-08-05,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,42,0,15,27,3300,12,ok
+2025-08-05,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,9,31,16,24,4160,9,ok
+2025-08-05,PRO-001,Bananas 1kg,Produce,weekday,no,300,17,51,20,48,6000,14,ok
+2025-08-05,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,47,0,20,27,4000,16,ok
+2025-08-05,PRO-003,Potatoes 1kg,Produce,weekday,no,130,29,0,27,2,3510,18,restock
+2025-08-05,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,9,0,9,0,3510,10,restock
+2025-08-05,PAN-002,Red Lentils 500g,Pantry,weekday,yes,216,0,44,14,30,3024,10,ok
+2025-08-05,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,16,0,16,0,8320,11,restock
+2025-08-06,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,33,0,18,15,5220,18,restock
+2025-08-06,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,5,45,18,32,4140,12,ok
+2025-08-06,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,0,34,12,22,5520,8,ok
+2025-08-06,BAK-001,White Bread 500g,Bakery,weekday,no,180,25,0,18,7,3240,15,restock
+2025-08-06,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,yes,198,27,0,19,8,3762,12,restock
+2025-08-06,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,24,16,15,25,3900,9,ok
+2025-08-06,PRO-001,Bananas 1kg,Produce,weekday,no,300,48,0,25,23,7500,14,ok
+2025-08-06,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,27,0,20,7,4000,16,restock
+2025-08-06,PRO-003,Potatoes 1kg,Produce,weekday,no,130,2,83,28,57,3640,18,ok
+2025-08-06,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,0,0,0,0,10,restock
+2025-08-06,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,30,0,9,21,2160,10,ok
+2025-08-06,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,0,53,14,39,7280,11,ok
+2025-08-07,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,15,55,19,51,5510,18,ok
+2025-08-07,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,32,0,12,20,2760,12,ok
+2025-08-07,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,22,0,10,12,4600,8,ok
+2025-08-07,BAK-001,White Bread 500g,Bakery,weekday,no,180,7,58,22,43,3960,15,ok
+2025-08-07,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,8,48,11,45,2420,12,ok
+2025-08-07,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,25,0,7,18,1820,9,ok
+2025-08-07,PRO-001,Bananas 1kg,Produce,weekday,no,300,23,0,23,0,6900,14,restock
+2025-08-07,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,7,66,19,54,3800,16,ok
+2025-08-07,PRO-003,Potatoes 1kg,Produce,weekday,no,130,57,0,22,35,2860,18,ok
+2025-08-07,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,47,14,33,5460,10,ok
+2025-08-07,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,21,0,12,9,2880,10,restock
+2025-08-07,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,39,14,11,42,5720,11,ok
+2025-08-08,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,51,0,26,25,7540,18,ok
+2025-08-08,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,20,0,12,8,2760,12,restock
+2025-08-08,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,12,0,8,4,3680,8,restock
+2025-08-08,BAK-001,White Bread 500g,Bakery,weekday,no,180,43,22,17,48,3060,15,ok
+2025-08-08,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,45,0,14,31,3080,12,ok
+2025-08-08,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,18,0,8,10,2080,9,ok
+2025-08-08,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,68,20,48,6000,14,ok
+2025-08-08,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,54,0,22,32,4400,16,ok
+2025-08-08,PRO-003,Potatoes 1kg,Produce,weekday,no,130,35,0,28,7,3640,18,restock
+2025-08-08,PAN-001,Basmati Rice 1kg,Pantry,weekday,yes,351,33,0,21,12,7371,10,ok
+2025-08-08,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,9,35,11,33,2640,10,ok
+2025-08-08,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,42,0,19,23,9880,11,ok
+2025-08-09,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,25,0,25,0,7250,18,restock
+2025-08-09,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,8,42,21,29,4830,12,ok
+2025-08-09,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,4,30,9,25,4140,8,ok
+2025-08-09,BAK-001,White Bread 500g,Bakery,weekend,yes,162,48,0,41,7,6642,15,restock
+2025-08-09,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,31,0,22,9,4840,12,restock
+2025-08-09,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,10,0,10,0,2600,9,restock
+2025-08-09,PRO-001,Bananas 1kg,Produce,weekend,no,300,48,0,29,19,8700,14,ok
+2025-08-09,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,32,0,29,3,5800,16,restock
+2025-08-09,PRO-003,Potatoes 1kg,Produce,weekend,no,130,7,78,35,50,4550,18,ok
+2025-08-09,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,12,35,17,30,6630,10,ok
+2025-08-09,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,33,0,19,14,4560,10,ok
+2025-08-09,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,23,0,16,7,8320,11,restock
+2025-08-10,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,0,70,31,39,8990,18,ok
+2025-08-10,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,29,21,17,33,3910,12,ok
+2025-08-10,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,25,0,13,12,5980,8,ok
+2025-08-10,BAK-001,White Bread 500g,Bakery,weekend,no,180,7,58,27,38,4860,15,ok
+2025-08-10,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,9,47,22,34,4840,12,ok
+2025-08-10,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,0,0,0,0,0,9,restock
+2025-08-10,PRO-001,Bananas 1kg,Produce,weekend,no,300,19,0,19,0,5700,14,restock
+2025-08-10,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,3,0,3,0,600,16,restock
+2025-08-10,PRO-003,Potatoes 1kg,Produce,weekend,no,130,50,35,34,51,4420,18,ok
+2025-08-10,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,30,0,12,18,4680,10,ok
+2025-08-10,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,14,0,14,0,3360,10,restock
+2025-08-10,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,7,46,14,39,7280,11,ok
+2025-08-11,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,39,31,22,48,6380,18,ok
+2025-08-11,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,33,0,14,19,3220,12,ok
+2025-08-11,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,12,0,3,9,1380,8,ok
+2025-08-11,BAK-001,White Bread 500g,Bakery,weekday,no,180,38,0,23,15,4140,15,restock
+2025-08-11,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,34,0,15,19,3300,12,ok
+2025-08-11,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,0,40,7,33,1820,9,ok
+2025-08-11,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,68,23,45,6900,14,ok
+2025-08-11,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,73,26,47,5200,16,ok
+2025-08-11,PRO-003,Potatoes 1kg,Produce,weekday,yes,117,51,0,38,13,4446,18,restock
+2025-08-11,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,18,0,12,6,4680,10,restock
+2025-08-11,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,13,31,3120,10,ok
+2025-08-11,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,39,0,12,27,6240,11,ok
+2025-08-12,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,48,0,23,25,6670,18,ok
+2025-08-12,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,19,0,14,5,3220,12,restock
+2025-08-12,DAI-003,Cheddar Cheese 200g,Dairy,weekday,yes,414,9,0,8,1,3312,8,restock
+2025-08-12,BAK-001,White Bread 500g,Bakery,weekday,no,180,15,50,18,47,3240,15,ok
+2025-08-12,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,19,0,16,3,3520,12,restock
+2025-08-12,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,33,0,13,20,3380,9,ok
+2025-08-12,PRO-001,Bananas 1kg,Produce,weekday,no,300,45,23,24,44,7200,14,ok
+2025-08-12,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,47,0,25,22,5000,16,ok
+2025-08-12,PRO-003,Potatoes 1kg,Produce,weekday,no,130,13,72,24,61,3120,18,ok
+2025-08-12,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,6,0,6,0,2340,10,restock
+2025-08-12,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,31,0,16,15,3840,10,ok
+2025-08-12,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,27,0,14,13,7280,11,ok
+2025-08-13,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,25,0,19,6,5510,18,restock
+2025-08-13,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,5,45,16,34,3680,12,ok
+2025-08-13,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,1,33,13,21,5980,8,ok
+2025-08-13,BAK-001,White Bread 500g,Bakery,weekday,no,180,47,0,20,27,3600,15,ok
+2025-08-13,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,3,53,21,35,4620,12,ok
+2025-08-13,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,20,20,11,29,2860,9,ok
+2025-08-13,PRO-001,Bananas 1kg,Produce,weekday,no,300,44,0,21,23,6300,14,ok
+2025-08-13,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,22,0,22,0,4400,16,restock
+2025-08-13,PRO-003,Potatoes 1kg,Produce,weekday,no,130,61,0,20,41,2600,18,ok
+2025-08-13,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,47,9,38,3510,10,ok
+2025-08-13,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,15,0,8,7,1920,10,restock
+2025-08-13,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,13,0,12,1,6240,11,restock
+2025-08-14,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,6,64,24,46,6960,18,ok
+2025-08-14,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,34,0,10,24,2300,12,ok
+2025-08-14,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,21,0,3,18,1380,8,ok
+2025-08-14,BAK-001,White Bread 500g,Bakery,weekday,no,180,27,0,22,5,3960,15,restock
+2025-08-14,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,35,21,16,40,3520,12,ok
+2025-08-14,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,29,0,14,15,3640,9,ok
+2025-08-14,PRO-001,Bananas 1kg,Produce,weekday,no,300,23,0,18,5,5400,14,restock
+2025-08-14,PRO-002,Tomatoes 1kg,Produce,weekday,yes,180,0,73,33,40,5940,16,ok
+2025-08-14,PRO-003,Potatoes 1kg,Produce,weekday,no,130,41,0,25,16,3250,18,restock
+2025-08-14,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,38,0,8,30,3120,10,ok
+2025-08-14,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,7,37,15,29,3600,10,ok
+2025-08-14,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,1,52,18,35,9360,11,ok
+2025-08-15,DAI-001,Whole Milk 1L,Dairy,weekday,yes,261,46,0,32,14,8352,18,restock
+2025-08-15,DAI-002,Plain Yogurt 500g,Dairy,weekday,yes,207,24,0,17,7,3519,12,restock
+2025-08-15,DAI-003,Cheddar Cheese 200g,Dairy,weekday,yes,414,18,0,15,3,6210,8,restock
+2025-08-15,BAK-001,White Bread 500g,Bakery,weekday,no,180,5,60,26,39,4680,15,ok
+2025-08-15,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,40,0,12,28,2640,12,ok
+2025-08-15,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,15,0,15,0,3900,9,restock
+2025-08-15,PRO-001,Bananas 1kg,Produce,weekday,no,300,5,63,15,53,4500,14,ok
+2025-08-15,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,40,0,24,16,4800,16,restock
+2025-08-15,PRO-003,Potatoes 1kg,Produce,weekday,no,130,16,0,16,0,2080,18,restock
+2025-08-15,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,30,0,17,13,6630,10,ok
+2025-08-15,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,29,15,15,29,3600,10,ok
+2025-08-15,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,35,0,13,22,6760,11,ok
+2025-08-16,DAI-001,Whole Milk 1L,Dairy,weekend,yes,261,14,56,37,33,9657,18,ok
+2025-08-16,DAI-002,Plain Yogurt 500g,Dairy,weekend,yes,207,7,43,23,27,4761,12,ok
+2025-08-16,DAI-003,Cheddar Cheese 200g,Dairy,weekend,yes,414,3,31,10,24,4140,8,ok
+2025-08-16,BAK-001,White Bread 500g,Bakery,weekend,no,180,39,0,32,7,5760,15,restock
+2025-08-16,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,28,0,21,7,4620,12,restock
+2025-08-16,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,0,40,13,27,3380,9,ok
+2025-08-16,PRO-001,Bananas 1kg,Produce,weekend,no,300,53,0,23,30,6900,14,ok
+2025-08-16,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,16,57,27,46,5400,16,ok
+2025-08-16,PRO-003,Potatoes 1kg,Produce,weekend,no,130,0,0,0,0,0,18,restock
+2025-08-16,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,13,34,15,32,5850,10,ok
+2025-08-16,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,29,0,15,14,3600,10,ok
+2025-08-16,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,22,0,13,9,6760,11,restock
+2025-08-17,DAI-001,Whole Milk 1L,Dairy,weekend,yes,261,33,0,33,0,8613,18,restock
+2025-08-17,DAI-002,Plain Yogurt 500g,Dairy,weekend,yes,207,27,23,27,23,5589,12,ok
+2025-08-17,DAI-003,Cheddar Cheese 200g,Dairy,weekend,yes,414,24,0,18,6,7452,8,restock
+2025-08-17,BAK-001,White Bread 500g,Bakery,weekend,no,180,7,58,28,37,5040,15,ok
+2025-08-17,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,7,0,7,0,1540,12,restock
+2025-08-17,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,27,0,11,16,2860,9,ok
+2025-08-17,PRO-001,Bananas 1kg,Produce,weekend,yes,270,30,0,30,0,8100,14,restock
+2025-08-17,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,46,0,31,15,6200,16,restock
+2025-08-17,PRO-003,Potatoes 1kg,Produce,weekend,no,130,0,85,34,51,4420,18,ok
+2025-08-17,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,32,0,16,16,6240,10,ok
+2025-08-17,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,14,0,11,3,2640,10,restock
+2025-08-17,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,9,44,16,37,8320,11,ok
+2025-08-18,DAI-001,Whole Milk 1L,Dairy,weekday,yes,261,0,70,32,38,8352,18,ok
+2025-08-18,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,23,0,19,4,4370,12,restock
+2025-08-18,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,6,28,9,25,4140,8,ok
+2025-08-18,BAK-001,White Bread 500g,Bakery,weekday,no,180,37,0,26,11,4680,15,restock
+2025-08-18,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,0,0,0,0,12,restock
+2025-08-18,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,16,0,11,5,2860,9,restock
+2025-08-18,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,0,0,0,0,14,restock
+2025-08-18,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,15,58,21,52,4200,16,ok
+2025-08-18,PRO-003,Potatoes 1kg,Produce,weekday,no,130,51,0,24,27,3120,18,ok
+2025-08-18,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,16,0,8,8,3120,10,restock
+2025-08-18,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,3,41,12,32,2880,10,ok
+2025-08-18,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,37,0,13,24,6760,11,ok
+2025-08-19,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,38,0,23,15,6670,18,restock
+2025-08-19,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,4,46,18,32,4140,12,ok
+2025-08-19,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,25,0,8,17,3680,8,ok
+2025-08-19,BAK-001,White Bread 500g,Bakery,weekday,no,180,11,54,22,43,3960,15,ok
+2025-08-19,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,0,0,0,0,12,restock
+2025-08-19,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,5,0,5,0,1300,9,restock
+2025-08-19,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,68,25,43,7500,14,ok
+2025-08-19,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,52,0,24,28,4800,16,ok
+2025-08-19,PRO-003,Potatoes 1kg,Produce,weekday,no,130,27,0,19,8,2470,18,restock
+2025-08-19,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,8,39,15,32,5850,10,ok
+2025-08-19,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,32,0,8,24,1920,10,ok
+2025-08-19,PAN-003,Cooking Oil 1L,Pantry,weekday,yes,468,24,0,16,8,7488,11,restock
+2025-08-20,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,15,55,19,51,5510,18,ok
+2025-08-20,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,32,0,15,17,3450,12,ok
+2025-08-20,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,17,0,11,6,5060,8,restock
+2025-08-20,BAK-001,White Bread 500g,Bakery,weekday,no,180,43,0,21,22,3780,15,ok
+2025-08-20,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,0,0,0,0,12,restock
+2025-08-20,BAK-003,Burger Buns 6 Pack,Bakery,weekday,yes,234,0,40,16,24,3744,9,ok
+2025-08-20,PRO-001,Bananas 1kg,Produce,weekday,no,300,43,0,22,21,6600,14,ok
+2025-08-20,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,28,0,27,1,5400,16,restock
+2025-08-20,PRO-003,Potatoes 1kg,Produce,weekday,no,130,8,77,28,57,3640,18,ok
+2025-08-20,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,32,0,7,25,2730,10,ok
+2025-08-20,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,24,0,11,13,2640,10,ok
+2025-08-20,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,8,45,18,35,9360,11,ok
+2025-08-21,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,51,0,23,28,6670,18,ok
+2025-08-21,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,17,0,13,4,2990,12,restock
+2025-08-21,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,6,0,6,0,2760,8,restock
+2025-08-21,BAK-001,White Bread 500g,Bakery,weekday,no,180,22,0,19,3,3420,15,restock
+2025-08-21,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,16,40,3520,12,ok
+2025-08-21,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,24,0,7,17,1820,9,ok
+2025-08-21,PRO-001,Bananas 1kg,Produce,weekday,no,300,21,0,17,4,5100,14,restock
+2025-08-21,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,1,72,19,54,3800,16,ok
+2025-08-21,PRO-003,Potatoes 1kg,Produce,weekday,no,130,57,0,29,28,3770,18,ok
+2025-08-21,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,25,0,13,12,5070,10,ok
+2025-08-21,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,13,0,7,6,1680,10,restock
+2025-08-21,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,35,18,15,38,7800,11,ok
+2025-08-22,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,28,0,18,10,5220,18,restock
+2025-08-22,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,4,0,4,0,920,12,restock
+2025-08-22,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,0,34,9,25,4140,8,ok
+2025-08-22,BAK-001,White Bread 500g,Bakery,weekday,no,180,3,62,18,47,3240,15,ok
+2025-08-22,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,40,0,11,29,2420,12,ok
+2025-08-22,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,17,0,16,1,4160,9,restock
+2025-08-22,PRO-001,Bananas 1kg,Produce,weekday,no,300,4,64,21,47,6300,14,ok
+2025-08-22,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,54,0,22,32,4400,16,ok
+2025-08-22,PRO-003,Potatoes 1kg,Produce,weekday,no,130,28,0,28,0,3640,18,restock
+2025-08-22,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,12,0,12,0,4680,10,restock
+2025-08-22,PAN-002,Red Lentils 500g,Pantry,weekday,yes,216,6,38,14,30,3024,10,ok
+2025-08-22,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,38,0,9,29,4680,11,ok
+2025-08-23,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,10,60,28,42,8120,18,ok
+2025-08-23,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,0,50,19,31,4370,12,ok
+2025-08-23,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,25,9,14,20,6440,8,ok
+2025-08-23,BAK-001,White Bread 500g,Bakery,weekend,no,180,47,0,33,14,5940,15,restock
+2025-08-23,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,yes,198,29,0,25,4,4950,12,restock
+2025-08-23,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,1,39,12,28,3120,9,ok
+2025-08-23,PRO-001,Bananas 1kg,Produce,weekend,no,300,47,0,23,24,6900,14,ok
+2025-08-23,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,32,0,26,6,5200,16,restock
+2025-08-23,PRO-003,Potatoes 1kg,Produce,weekend,no,130,0,0,0,0,0,18,restock
+2025-08-23,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,0,47,18,29,7020,10,ok
+2025-08-23,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,30,0,14,16,3360,10,ok
+2025-08-23,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,29,0,18,11,9360,11,restock
+2025-08-24,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,42,0,32,10,9280,18,restock
+2025-08-24,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,31,19,20,30,4600,12,ok
+2025-08-24,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,20,0,10,10,4600,8,ok
+2025-08-24,BAK-001,White Bread 500g,Bakery,weekend,no,180,14,51,28,37,5040,15,ok
+2025-08-24,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,4,0,4,0,880,12,restock
+2025-08-24,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,28,0,13,15,3380,9,ok
+2025-08-24,PRO-001,Bananas 1kg,Produce,weekend,no,300,24,0,23,1,6900,14,restock
+2025-08-24,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,6,67,32,41,6400,16,ok
+2025-08-24,PRO-003,Potatoes 1kg,Produce,weekend,no,130,0,85,35,50,4550,18,ok
+2025-08-24,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,29,0,13,16,5070,10,ok
+2025-08-24,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,16,0,16,0,3840,10,restock
+2025-08-24,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,11,42,19,34,9880,11,ok
+2025-08-25,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,10,60,17,53,4930,18,ok
+2025-08-25,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,30,0,17,13,3910,12,ok
+2025-08-25,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,10,0,6,4,2760,8,restock
+2025-08-25,BAK-001,White Bread 500g,Bakery,weekday,no,180,37,0,17,20,3060,15,ok
+2025-08-25,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,19,37,4180,12,ok
+2025-08-25,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,15,0,6,9,1560,9,restock
+2025-08-25,PRO-001,Bananas 1kg,Produce,weekday,no,300,1,67,17,51,5100,14,ok
+2025-08-25,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,41,32,21,52,4200,16,ok
+2025-08-25,PRO-003,Potatoes 1kg,Produce,weekday,no,130,50,0,27,23,3510,18,ok
+2025-08-25,PAN-001,Basmati Rice 1kg,Pantry,weekday,yes,351,16,0,16,0,5616,10,restock
+2025-08-25,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,0,0,0,0,10,restock
+2025-08-25,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,34,0,19,15,9880,11,ok
+2025-08-26,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,53,0,26,27,7540,18,ok
+2025-08-26,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,13,0,13,0,2990,12,restock
+2025-08-26,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,4,30,5,29,2300,8,ok
+2025-08-26,BAK-001,White Bread 500g,Bakery,weekday,yes,162,20,0,20,0,3240,15,restock
+2025-08-26,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,37,0,11,26,2420,12,ok
+2025-08-26,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,9,31,9,31,2340,9,ok
+2025-08-26,PRO-001,Bananas 1kg,Produce,weekday,no,300,51,17,21,47,6300,14,ok
+2025-08-26,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,52,0,18,34,3600,16,ok
+2025-08-26,PRO-003,Potatoes 1kg,Produce,weekday,no,130,23,0,22,1,2860,18,restock
+2025-08-26,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,0,0,0,0,10,restock
+2025-08-26,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,13,31,3120,10,ok
+2025-08-26,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,15,0,14,1,7280,11,restock
+2025-08-27,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,27,0,22,5,6380,18,restock
+2025-08-27,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,0,50,14,36,3220,12,ok
+2025-08-27,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,29,0,8,21,3680,8,ok
+2025-08-27,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,23,42,4140,15,ok
+2025-08-27,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,26,0,15,11,3300,12,restock
+2025-08-27,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,31,9,16,24,4160,9,ok
+2025-08-27,PRO-001,Bananas 1kg,Produce,weekday,no,300,47,0,22,25,6600,14,ok
+2025-08-27,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,34,0,24,10,4800,16,restock
+2025-08-27,PRO-003,Potatoes 1kg,Produce,weekday,no,130,1,84,23,62,2990,18,ok
+2025-08-27,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,47,9,38,3510,10,ok
+2025-08-27,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,31,0,7,24,1680,10,ok
+2025-08-27,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,1,52,12,41,6240,11,ok
+2025-08-28,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,5,65,23,47,6670,18,ok
+2025-08-28,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,36,0,12,24,2760,12,ok
+2025-08-28,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,21,0,9,12,4140,8,ok
+2025-08-28,BAK-001,White Bread 500g,Bakery,weekday,no,180,42,0,17,25,3060,15,ok
+2025-08-28,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,11,45,13,43,2860,12,ok
+2025-08-28,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,24,0,8,16,2080,9,ok
+2025-08-28,PRO-001,Bananas 1kg,Produce,weekday,no,300,25,0,18,7,5400,14,restock
+2025-08-28,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,10,63,25,48,5000,16,ok
+2025-08-28,PRO-003,Potatoes 1kg,Produce,weekday,yes,117,62,0,41,21,4797,18,ok
+2025-08-28,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,38,0,11,27,4290,10,ok
+2025-08-28,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,24,0,8,16,1920,10,ok
+2025-08-28,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,41,12,18,35,9360,11,ok
+2025-08-29,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,47,0,23,24,6670,18,ok
+2025-08-29,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,24,0,15,9,3450,12,restock
+2025-08-29,DAI-003,Cheddar Cheese 200g,Dairy,weekday,yes,414,12,0,8,4,3312,8,restock
+2025-08-29,BAK-001,White Bread 500g,Bakery,weekday,no,180,25,40,23,42,4140,15,ok
+2025-08-29,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,43,0,13,30,2860,12,ok
+2025-08-29,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,16,0,11,5,2860,9,restock
+2025-08-29,PRO-001,Bananas 1kg,Produce,weekday,no,300,7,0,7,0,2100,14,restock
+2025-08-29,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,48,0,18,30,3600,16,ok
+2025-08-29,PRO-003,Potatoes 1kg,Produce,weekday,no,130,21,0,21,0,2730,18,restock
+2025-08-29,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,27,0,12,15,4680,10,ok
+2025-08-29,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,16,28,13,31,3120,10,ok
+2025-08-29,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,35,0,16,19,8320,11,ok
+2025-08-30,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,24,0,24,0,6960,18,restock
+2025-08-30,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,9,41,15,35,3450,12,ok
+2025-08-30,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,4,30,11,23,5060,8,ok
+2025-08-30,BAK-001,White Bread 500g,Bakery,weekend,no,180,42,0,23,19,4140,15,ok
+2025-08-30,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,30,0,17,13,3740,12,ok
+2025-08-30,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,5,35,10,30,2600,9,ok
+2025-08-30,PRO-001,Bananas 1kg,Produce,weekend,no,300,0,68,22,46,6600,14,ok
+2025-08-30,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,30,0,25,5,5000,16,restock
+2025-08-30,PRO-003,Potatoes 1kg,Produce,weekend,no,130,0,85,30,55,3900,18,ok
+2025-08-30,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,15,32,18,29,7020,10,ok
+2025-08-30,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,31,0,16,15,3840,10,ok
+2025-08-30,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,19,0,18,1,9360,11,restock
+2025-08-31,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,0,70,32,38,9280,18,ok
+2025-08-31,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,35,15,20,30,4600,12,ok
+2025-08-31,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,23,0,8,15,3680,8,ok
+2025-08-31,BAK-001,White Bread 500g,Bakery,weekend,no,180,19,0,19,0,3420,15,restock
+2025-08-31,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,13,0,13,0,2860,12,restock
+2025-08-31,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,30,0,13,17,3380,9,ok
+2025-08-31,PRO-001,Bananas 1kg,Produce,weekend,no,300,46,0,24,22,7200,14,ok
+2025-08-31,PRO-002,Tomatoes 1kg,Produce,weekend,yes,180,5,0,5,0,900,16,restock
+2025-08-31,PRO-003,Potatoes 1kg,Produce,weekend,no,130,55,30,29,56,3770,18,ok
+2025-08-31,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,29,0,14,15,5460,10,ok
+2025-08-31,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,15,0,15,0,3600,10,restock
+2025-08-31,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,1,52,22,31,11440,11,ok
+2025-09-01,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,38,32,17,53,4930,18,ok
+2025-09-01,DAI-002,Plain Yogurt 500g,Dairy,weekday,yes,207,30,0,25,5,5175,12,restock
+2025-09-01,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,15,0,4,11,1840,8,ok
+2025-09-01,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,22,43,3960,15,ok
+2025-09-01,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,21,35,4620,12,ok
+2025-09-01,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,17,0,7,10,1820,9,ok
+2025-09-01,PRO-001,Bananas 1kg,Produce,weekday,no,300,22,0,22,0,6600,14,restock
+2025-09-01,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,73,21,52,4200,16,ok
+2025-09-01,PRO-003,Potatoes 1kg,Produce,weekday,no,130,56,0,29,27,3770,18,ok
+2025-09-01,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,15,0,7,8,2730,10,restock
+2025-09-01,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,15,29,3600,10,ok
+2025-09-01,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,31,0,16,15,8320,11,ok
+2025-09-02,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,53,0,17,36,4930,18,ok
+2025-09-02,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,5,45,17,33,3910,12,ok
+2025-09-02,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,11,0,7,4,3220,8,restock
+2025-09-02,BAK-001,White Bread 500g,Bakery,weekday,no,180,43,0,17,26,3060,15,ok
+2025-09-02,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,35,0,14,21,3080,12,ok
+2025-09-02,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,10,0,8,2,2080,9,restock
+2025-09-02,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,68,18,50,5400,14,ok
+2025-09-02,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,52,0,28,24,5600,16,ok
+2025-09-02,PRO-003,Potatoes 1kg,Produce,weekday,no,130,27,0,25,2,3250,18,restock
+2025-09-02,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,8,0,8,0,3120,10,restock
+2025-09-02,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,29,0,6,23,1440,10,ok
+2025-09-02,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,15,0,15,0,7800,11,restock
+2025-09-03,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,36,0,26,10,7540,18,restock
+2025-09-03,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,33,0,14,19,3220,12,ok
+2025-09-03,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,4,30,8,26,3680,8,ok
+2025-09-03,BAK-001,White Bread 500g,Bakery,weekday,no,180,26,0,22,4,3960,15,restock
+2025-09-03,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,21,0,16,5,3520,12,restock
+2025-09-03,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,2,38,6,34,1560,9,ok
+2025-09-03,PRO-001,Bananas 1kg,Produce,weekday,yes,270,50,0,31,19,8370,14,ok
+2025-09-03,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,24,0,24,0,4800,16,restock
+2025-09-03,PRO-003,Potatoes 1kg,Produce,weekday,no,130,2,83,27,58,3510,18,ok
+2025-09-03,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,0,47,8,39,3120,10,ok
+2025-09-03,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,23,0,9,14,2160,10,ok
+2025-09-03,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,0,53,14,39,7280,11,ok
+2025-09-04,DAI-001,Whole Milk 1L,Dairy,weekday,yes,261,10,0,10,0,2610,18,restock
+2025-09-04,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,19,0,11,8,2530,12,restock
+2025-09-04,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,26,0,5,21,2300,8,ok
+2025-09-04,BAK-001,White Bread 500g,Bakery,weekday,no,180,4,61,16,49,2880,15,ok
+2025-09-04,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,5,51,11,45,2420,12,ok
+2025-09-04,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,34,0,13,21,3380,9,ok
+2025-09-04,PRO-001,Bananas 1kg,Produce,weekday,no,300,19,0,18,1,5400,14,restock
+2025-09-04,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,0,0,0,0,16,restock
+2025-09-04,PRO-003,Potatoes 1kg,Produce,weekday,no,130,58,0,25,33,3250,18,ok
+2025-09-04,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,39,0,14,25,5460,10,ok
+2025-09-04,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,14,0,8,6,1920,10,restock
+2025-09-04,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,39,14,9,44,4680,11,ok
+2025-09-05,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,0,70,22,48,6380,18,ok
+2025-09-05,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,8,42,9,41,2070,12,ok
+2025-09-05,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,21,0,13,8,5980,8,restock
+2025-09-05,BAK-001,White Bread 500g,Bakery,weekday,no,180,49,16,25,40,4500,15,ok
+2025-09-05,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,45,0,14,31,3080,12,ok
+2025-09-05,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,21,0,9,12,2340,9,ok
+2025-09-05,PRO-001,Bananas 1kg,Produce,weekday,no,300,1,0,1,0,300,14,restock
+2025-09-05,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,0,0,0,0,16,restock
+2025-09-05,PRO-003,Potatoes 1kg,Produce,weekday,no,130,33,0,22,11,2860,18,restock
+2025-09-05,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,25,0,10,15,3900,10,ok
+2025-09-05,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,6,38,14,30,3360,10,ok
+2025-09-05,PAN-003,Cooking Oil 1L,Pantry,weekday,yes,468,44,0,23,21,10764,11,ok
+2025-09-06,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,48,0,26,22,7540,18,ok
+2025-09-06,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,41,0,23,18,5290,12,ok
+2025-09-06,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,8,26,9,25,4140,8,ok
+2025-09-06,BAK-001,White Bread 500g,Bakery,weekend,no,180,40,0,24,16,4320,15,ok
+2025-09-06,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,31,0,20,11,4400,12,restock
+2025-09-06,BAK-003,Burger Buns 6 Pack,Bakery,weekend,yes,234,12,0,12,0,2808,9,restock
+2025-09-06,PRO-001,Bananas 1kg,Produce,weekend,no,300,0,68,27,41,8100,14,ok
+2025-09-06,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,0,73,34,39,6800,16,ok
+2025-09-06,PRO-003,Potatoes 1kg,Produce,weekend,no,130,11,74,34,51,4420,18,ok
+2025-09-06,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,15,32,14,33,5460,10,ok
+2025-09-06,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,30,0,17,13,4080,10,ok
+2025-09-06,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,21,0,21,0,10920,11,restock
+2025-09-07,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,22,0,22,0,6380,18,restock
+2025-09-07,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,18,32,14,36,3220,12,ok
+2025-09-07,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,25,0,9,16,4140,8,ok
+2025-09-07,BAK-001,White Bread 500g,Bakery,weekend,no,180,16,0,16,0,2880,15,restock
+2025-09-07,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,11,0,11,0,2420,12,restock
+2025-09-07,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,0,40,13,27,3380,9,ok
+2025-09-07,PRO-001,Bananas 1kg,Produce,weekend,no,300,41,0,27,14,8100,14,restock
+2025-09-07,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,39,0,28,11,5600,16,restock
+2025-09-07,PRO-003,Potatoes 1kg,Produce,weekend,no,130,51,34,29,56,3770,18,ok
+2025-09-07,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,33,0,19,14,7410,10,ok
+2025-09-07,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,13,0,13,0,3120,10,restock
+2025-09-07,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,0,53,16,37,8320,11,ok
+2025-09-08,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,0,70,19,51,5510,18,ok
+2025-09-08,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,36,0,19,17,4370,12,ok
+2025-09-08,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,16,0,13,3,5980,8,restock
+2025-09-08,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,25,40,4500,15,ok
+2025-09-08,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,16,40,3520,12,ok
+2025-09-08,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,27,0,9,18,2340,9,ok
+2025-09-08,PRO-001,Bananas 1kg,Produce,weekday,no,300,14,54,17,51,5100,14,ok
+2025-09-08,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,11,62,20,53,4000,16,ok
+2025-09-08,PRO-003,Potatoes 1kg,Produce,weekday,no,130,56,0,23,33,2990,18,ok
+2025-09-08,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,14,0,9,5,3510,10,restock
+2025-09-08,PAN-002,Red Lentils 500g,Pantry,weekday,yes,216,0,0,0,0,0,10,restock
+2025-09-08,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,37,0,9,28,4680,11,ok
+2025-09-09,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,51,0,24,27,6960,18,ok
+2025-09-09,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,17,0,15,2,3450,12,restock
+2025-09-09,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,3,31,9,25,4140,8,ok
+2025-09-09,BAK-001,White Bread 500g,Bakery,weekday,no,180,40,0,19,21,3420,15,ok
+2025-09-09,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,yes,198,40,0,23,17,4554,12,ok
+2025-09-09,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,18,0,14,4,3640,9,restock
+2025-09-09,PRO-001,Bananas 1kg,Produce,weekday,no,300,51,17,22,46,6600,14,ok
+2025-09-09,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,53,0,23,30,4600,16,ok
+2025-09-09,PRO-003,Potatoes 1kg,Produce,weekday,no,130,33,0,26,7,3380,18,restock
+2025-09-09,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,5,42,8,39,3120,10,ok
+2025-09-09,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,0,0,0,0,10,restock
+2025-09-09,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,28,0,15,13,7800,11,ok
+2025-09-10,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,27,0,17,10,4930,18,restock
+2025-09-10,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,2,48,15,35,3450,12,ok
+2025-09-10,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,25,0,8,17,3680,8,ok
+2025-09-10,BAK-001,White Bread 500g,Bakery,weekday,no,180,21,0,21,0,3780,15,restock
+2025-09-10,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,17,0,17,0,3740,12,restock
+2025-09-10,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,4,36,14,26,3640,9,ok
+2025-09-10,PRO-001,Bananas 1kg,Produce,weekday,no,300,46,0,22,24,6600,14,ok
+2025-09-10,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,30,0,26,4,5200,16,restock
+2025-09-10,PRO-003,Potatoes 1kg,Produce,weekday,no,130,7,0,7,0,910,18,restock
+2025-09-10,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,39,0,8,31,3120,10,ok
+2025-09-10,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,9,35,2160,10,ok
+2025-09-10,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,13,0,10,3,5200,11,restock
+2025-09-11,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,10,60,18,52,5220,18,ok
+2025-09-11,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,35,0,15,20,3450,12,ok
+2025-09-11,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,17,0,6,11,2760,8,ok
+2025-09-11,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,0,0,0,0,15,restock
+2025-09-11,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,18,38,3960,12,ok
+2025-09-11,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,26,0,8,18,2080,9,ok
+2025-09-11,PRO-001,Bananas 1kg,Produce,weekday,no,300,24,0,16,8,4800,14,restock
+2025-09-11,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,4,69,22,51,4400,16,ok
+2025-09-11,PRO-003,Potatoes 1kg,Produce,weekday,no,130,0,0,0,0,0,18,restock
+2025-09-11,PAN-001,Basmati Rice 1kg,Pantry,weekday,yes,351,31,0,19,12,6669,10,ok
+2025-09-11,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,35,0,12,23,2880,10,ok
+2025-09-11,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,3,50,15,38,7800,11,ok
+2025-09-12,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,52,0,23,29,6670,18,ok
+2025-09-12,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,20,0,17,3,3910,12,restock
+2025-09-12,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,11,0,5,6,2300,8,restock
+2025-09-12,BAK-001,White Bread 500g,Bakery,weekday,yes,162,0,65,36,29,5832,15,ok
+2025-09-12,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,38,0,17,21,3740,12,ok
+2025-09-12,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,18,0,7,11,1820,9,ok
+2025-09-12,PRO-001,Bananas 1kg,Produce,weekday,no,300,8,60,20,48,6000,14,ok
+2025-09-12,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,51,0,25,26,5000,16,ok
+2025-09-12,PRO-003,Potatoes 1kg,Produce,weekday,no,130,0,85,19,66,2470,18,ok
+2025-09-12,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,12,0,12,0,4680,10,restock
+2025-09-12,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,23,21,13,31,3120,10,ok
+2025-09-12,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,38,0,18,20,9360,11,ok
+2025-09-13,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,29,0,29,0,8410,18,restock
+2025-09-13,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,3,47,16,34,3680,12,ok
+2025-09-13,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,6,28,12,22,5520,8,ok
+2025-09-13,BAK-001,White Bread 500g,Bakery,weekend,no,180,29,0,29,0,5220,15,restock
+2025-09-13,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,21,0,21,0,4620,12,restock
+2025-09-13,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,11,0,11,0,2860,9,restock
+2025-09-13,PRO-001,Bananas 1kg,Produce,weekend,no,300,48,0,29,19,8700,14,ok
+2025-09-13,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,26,0,26,0,5200,16,restock
+2025-09-13,PRO-003,Potatoes 1kg,Produce,weekend,no,130,66,0,33,33,4290,18,ok
+2025-09-13,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,0,47,17,30,6630,10,ok
+2025-09-13,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,31,0,17,14,4080,10,ok
+2025-09-13,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,20,0,13,7,6760,11,restock
+2025-09-14,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,0,0,0,0,0,18,restock
+2025-09-14,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,34,16,21,29,4830,12,ok
+2025-09-14,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,22,0,13,9,5980,8,ok
+2025-09-14,BAK-001,White Bread 500g,Bakery,weekend,no,180,0,65,23,42,4140,15,ok
+2025-09-14,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,0,56,16,40,3520,12,ok
+2025-09-14,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,0,40,15,25,3900,9,ok
+2025-09-14,PRO-001,Bananas 1kg,Produce,weekend,no,300,19,0,19,0,5700,14,restock
+2025-09-14,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,0,73,29,44,5800,16,ok
+2025-09-14,PRO-003,Potatoes 1kg,Produce,weekend,yes,117,33,52,44,41,5148,18,ok
+2025-09-14,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,30,0,14,16,5460,10,ok
+2025-09-14,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,14,0,14,0,3360,10,restock
+2025-09-14,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,7,46,22,31,11440,11,ok
+2025-09-15,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,0,70,22,48,6380,18,ok
+2025-09-15,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,29,0,17,12,3910,12,restock
+2025-09-15,DAI-003,Cheddar Cheese 200g,Dairy,weekday,yes,414,9,0,8,1,3312,8,restock
+2025-09-15,BAK-001,White Bread 500g,Bakery,weekday,no,180,42,0,21,21,3780,15,ok
+2025-09-15,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,40,0,12,28,2640,12,ok
+2025-09-15,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,25,0,13,12,3380,9,ok
+2025-09-15,PRO-001,Bananas 1kg,Produce,weekday,no,300,0,68,23,45,6900,14,ok
+2025-09-15,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,44,29,25,48,5000,16,ok
+2025-09-15,PRO-003,Potatoes 1kg,Produce,weekday,no,130,41,0,25,16,3250,18,restock
+2025-09-15,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,16,0,8,8,3120,10,restock
+2025-09-15,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,12,32,2880,10,ok
+2025-09-15,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,31,0,18,13,9360,11,ok
+2025-09-16,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,48,0,26,22,7540,18,ok
+2025-09-16,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,12,38,13,37,2990,12,ok
+2025-09-16,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,1,33,4,30,1840,8,ok
+2025-09-16,BAK-001,White Bread 500g,Bakery,weekday,no,180,21,0,21,0,3780,15,restock
+2025-09-16,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,28,0,19,9,4180,12,restock
+2025-09-16,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,12,0,9,3,2340,9,restock
+2025-09-16,PRO-001,Bananas 1kg,Produce,weekday,no,300,45,23,19,49,5700,14,ok
+2025-09-16,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,48,0,22,26,4400,16,ok
+2025-09-16,PRO-003,Potatoes 1kg,Produce,weekday,no,130,16,69,24,61,3120,18,ok
+2025-09-16,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,8,39,11,36,4290,10,ok
+2025-09-16,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,32,0,8,24,1920,10,ok
+2025-09-16,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,13,0,13,0,6760,11,restock
+2025-09-17,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,22,0,22,0,6380,18,restock
+2025-09-17,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,37,0,9,28,2070,12,ok
+2025-09-17,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,30,0,11,19,5060,8,ok
+2025-09-17,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,17,48,3060,15,ok
+2025-09-17,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,9,0,9,0,1980,12,restock
+2025-09-17,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,3,37,8,32,2080,9,ok
+2025-09-17,PRO-001,Bananas 1kg,Produce,weekday,no,300,49,0,24,25,7200,14,ok
+2025-09-17,PRO-002,Tomatoes 1kg,Produce,weekday,yes,180,26,0,26,0,4680,16,restock
+2025-09-17,PRO-003,Potatoes 1kg,Produce,weekday,no,130,61,0,23,38,2990,18,ok
+2025-09-17,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,36,0,10,26,3900,10,ok
+2025-09-17,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,24,0,14,10,3360,10,restock
+2025-09-17,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,0,0,0,0,0,11,restock
+2025-09-18,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,0,70,23,47,6670,18,ok
+2025-09-18,DAI-002,Plain Yogurt 500g,Dairy,weekday,yes,207,28,0,23,5,4761,12,restock
+2025-09-18,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,19,0,6,13,2760,8,ok
+2025-09-18,BAK-001,White Bread 500g,Bakery,weekday,no,180,48,0,21,27,3780,15,ok
+2025-09-18,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,12,44,2640,12,ok
+2025-09-18,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,32,0,9,23,2340,9,ok
+2025-09-18,PRO-001,Bananas 1kg,Produce,weekday,no,300,25,0,15,10,4500,14,restock
+2025-09-18,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,0,0,0,0,16,restock
+2025-09-18,PRO-003,Potatoes 1kg,Produce,weekday,no,130,38,0,21,17,2730,18,restock
+2025-09-18,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,26,0,15,11,5850,10,ok
+2025-09-18,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,10,34,16,28,3840,10,ok
+2025-09-18,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,0,53,14,39,7280,11,ok
+2025-09-19,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,47,0,26,21,7540,18,ok
+2025-09-19,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,5,45,17,33,3910,12,ok
+2025-09-19,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,13,0,5,8,2300,8,restock
+2025-09-19,BAK-001,White Bread 500g,Bakery,weekday,no,180,27,38,23,42,4140,15,ok
+2025-09-19,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,44,0,12,32,2640,12,ok
+2025-09-19,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,23,0,12,11,3120,9,ok
+2025-09-19,PRO-001,Bananas 1kg,Produce,weekday,no,300,10,58,24,44,7200,14,ok
+2025-09-19,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,73,27,46,5400,16,ok
+2025-09-19,PRO-003,Potatoes 1kg,Produce,weekday,no,130,17,68,20,65,2600,18,ok
+2025-09-19,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,11,0,7,4,2730,10,restock
+2025-09-19,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,28,16,9,35,2160,10,ok
+2025-09-19,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,39,0,14,25,7280,11,ok
+2025-09-20,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,21,0,21,0,6090,18,restock
+2025-09-20,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,33,0,21,12,4830,12,restock
+2025-09-20,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,8,26,15,19,6900,8,ok
+2025-09-20,BAK-001,White Bread 500g,Bakery,weekend,no,180,42,0,29,13,5220,15,restock
+2025-09-20,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,32,0,16,16,3520,12,ok
+2025-09-20,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,11,0,11,0,2860,9,restock
+2025-09-20,PRO-001,Bananas 1kg,Produce,weekend,yes,270,44,0,33,11,8910,14,restock
+2025-09-20,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,46,0,30,16,6000,16,restock
+2025-09-20,PRO-003,Potatoes 1kg,Produce,weekend,no,130,65,0,31,34,4030,18,ok
+2025-09-20,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,4,43,20,27,7800,10,ok
+2025-09-20,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,35,0,16,19,3840,10,ok
+2025-09-20,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,25,0,21,4,10920,11,restock
+2025-09-21,DAI-001,Whole Milk 1L,Dairy,weekend,yes,261,0,70,36,34,9396,18,ok
+2025-09-21,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,12,38,13,37,2990,12,ok
+2025-09-21,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,19,0,6,13,2760,8,ok
+2025-09-21,BAK-001,White Bread 500g,Bakery,weekend,no,180,13,52,25,40,4500,15,ok
+2025-09-21,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,16,0,16,0,3520,12,restock
+2025-09-21,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,0,40,12,28,3120,9,ok
+2025-09-21,PRO-001,Bananas 1kg,Produce,weekend,no,300,11,57,27,41,8100,14,ok
+2025-09-21,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,16,0,16,0,3200,16,restock
+2025-09-21,PRO-003,Potatoes 1kg,Produce,weekend,no,130,34,51,27,58,3510,18,ok
+2025-09-21,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,27,0,17,10,6630,10,restock
+2025-09-21,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,19,0,15,4,3600,10,restock
+2025-09-21,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,4,49,22,31,11440,11,ok
+2025-09-22,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,34,36,25,45,7250,18,ok
+2025-09-22,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,37,0,9,28,2070,12,ok
+2025-09-22,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,13,0,7,6,3220,8,restock
+2025-09-22,BAK-001,White Bread 500g,Bakery,weekday,no,180,40,0,23,17,4140,15,ok
+2025-09-22,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,0,0,0,0,12,restock
+2025-09-22,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,28,0,12,16,3120,9,ok
+2025-09-22,PRO-001,Bananas 1kg,Produce,weekday,no,300,41,0,21,20,6300,14,ok
+2025-09-22,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,0,73,23,50,4600,16,ok
+2025-09-22,PRO-003,Potatoes 1kg,Produce,weekday,no,130,58,0,27,31,3510,18,ok
+2025-09-22,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,10,37,8,39,3120,10,ok
+2025-09-22,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,4,40,8,36,1920,10,ok
+2025-09-22,PAN-003,Cooking Oil 1L,Pantry,weekday,yes,468,31,0,17,14,7956,11,ok
+2025-09-23,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,45,0,25,20,7250,18,ok
+2025-09-23,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,28,0,16,12,3680,12,restock
+2025-09-23,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,6,0,6,0,2760,8,restock
+2025-09-23,BAK-001,White Bread 500g,Bakery,weekday,no,180,17,0,17,0,3060,15,restock
+2025-09-23,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,16,40,3520,12,ok
+2025-09-23,BAK-003,Burger Buns 6 Pack,Bakery,weekday,yes,234,16,0,11,5,2574,9,restock
+2025-09-23,PRO-001,Bananas 1kg,Produce,weekday,no,300,20,48,20,48,6000,14,ok
+2025-09-23,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,50,0,18,32,3600,16,ok
+2025-09-23,PRO-003,Potatoes 1kg,Produce,weekday,no,130,31,0,23,8,2990,18,restock
+2025-09-23,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,39,0,15,24,5850,10,ok
+2025-09-23,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,36,0,11,25,2640,10,ok
+2025-09-23,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,14,0,11,3,5720,11,restock
+2025-09-24,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,20,0,20,0,5800,18,restock
+2025-09-24,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,12,38,12,38,2760,12,ok
+2025-09-24,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,0,0,0,0,0,8,restock
+2025-09-24,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,0,0,0,0,15,restock
+2025-09-24,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,40,0,17,23,3740,12,ok
+2025-09-24,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,5,35,16,24,4160,9,ok
+2025-09-24,PRO-001,Bananas 1kg,Produce,weekday,no,300,48,0,19,29,5700,14,ok
+2025-09-24,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,32,0,23,9,4600,16,restock
+2025-09-24,PRO-003,Potatoes 1kg,Produce,weekday,no,130,8,77,21,64,2730,18,ok
+2025-09-24,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,24,0,9,15,3510,10,ok
+2025-09-24,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,25,0,7,18,1680,10,ok
+2025-09-24,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,3,0,3,0,1560,11,restock
+2025-09-25,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,0,70,25,45,7250,18,ok
+2025-09-25,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,38,0,12,26,2760,12,ok
+2025-09-25,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,0,34,3,31,1380,8,ok
+2025-09-25,BAK-001,White Bread 500g,Bakery,weekday,no,180,0,65,21,44,3780,15,ok
+2025-09-25,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,23,33,11,45,2420,12,ok
+2025-09-25,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,24,0,7,17,1820,9,ok
+2025-09-25,PRO-001,Bananas 1kg,Produce,weekday,no,300,29,0,23,6,6900,14,restock
+2025-09-25,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,9,64,22,51,4400,16,ok
+2025-09-25,PRO-003,Potatoes 1kg,Produce,weekday,no,130,64,0,26,38,3380,18,ok
+2025-09-25,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,15,0,7,8,2730,10,restock
+2025-09-25,PAN-002,Red Lentils 500g,Pantry,weekday,yes,216,18,0,18,0,3888,10,restock
+2025-09-25,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,0,53,13,40,6760,11,ok
+2025-09-26,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,45,0,27,18,7830,18,restock
+2025-09-26,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,26,0,18,8,4140,12,restock
+2025-09-26,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,31,0,9,22,4140,8,ok
+2025-09-26,BAK-001,White Bread 500g,Bakery,weekday,no,180,44,21,19,46,3420,15,ok
+2025-09-26,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,yes,198,45,0,19,26,3762,12,ok
+2025-09-26,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,17,0,12,5,3120,9,restock
+2025-09-26,PRO-001,Bananas 1kg,Produce,weekday,no,300,6,0,6,0,1800,14,restock
+2025-09-26,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,51,0,24,27,4800,16,ok
+2025-09-26,PRO-003,Potatoes 1kg,Produce,weekday,no,130,38,0,24,14,3120,18,restock
+2025-09-26,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,8,39,9,38,3510,10,ok
+2025-09-26,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,0,44,13,31,3120,10,ok
+2025-09-26,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,40,0,16,24,8320,11,ok
+2025-09-27,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,18,52,26,44,7540,18,ok
+2025-09-27,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,8,0,8,0,1840,12,restock
+2025-09-27,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,22,12,15,19,6900,8,ok
+2025-09-27,BAK-001,White Bread 500g,Bakery,weekend,no,180,46,0,26,20,4680,15,ok
+2025-09-27,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,26,0,26,0,5720,12,restock
+2025-09-27,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,5,35,17,23,4420,9,ok
+2025-09-27,PRO-001,Bananas 1kg,Produce,weekend,no,300,0,68,22,46,6600,14,ok
+2025-09-27,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,27,0,27,0,5400,16,restock
+2025-09-27,PRO-003,Potatoes 1kg,Produce,weekend,no,130,14,71,35,50,4550,18,ok
+2025-09-27,PAN-001,Basmati Rice 1kg,Pantry,weekend,no,390,38,9,15,32,5850,10,ok
+2025-09-27,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,31,0,10,21,2400,10,ok
+2025-09-27,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,24,0,17,7,8840,11,restock
+2025-09-28,DAI-001,Whole Milk 1L,Dairy,weekend,no,290,44,0,34,10,9860,18,restock
+2025-09-28,DAI-002,Plain Yogurt 500g,Dairy,weekend,no,230,0,50,17,33,3910,12,ok
+2025-09-28,DAI-003,Cheddar Cheese 200g,Dairy,weekend,no,460,19,0,9,10,4140,8,ok
+2025-09-28,BAK-001,White Bread 500g,Bakery,weekend,no,180,20,0,20,0,3600,15,restock
+2025-09-28,BAK-002,Whole Wheat Bread 500g,Bakery,weekend,no,220,0,0,0,0,0,12,restock
+2025-09-28,BAK-003,Burger Buns 6 Pack,Bakery,weekend,no,260,23,0,12,11,3120,9,ok
+2025-09-28,PRO-001,Bananas 1kg,Produce,weekend,no,300,46,0,30,16,9000,14,ok
+2025-09-28,PRO-002,Tomatoes 1kg,Produce,weekend,no,200,0,73,33,40,6600,16,ok
+2025-09-28,PRO-003,Potatoes 1kg,Produce,weekend,no,130,50,35,32,53,4160,18,ok
+2025-09-28,PAN-001,Basmati Rice 1kg,Pantry,weekend,yes,351,32,0,22,10,7722,10,restock
+2025-09-28,PAN-002,Red Lentils 500g,Pantry,weekend,no,240,21,0,17,4,4080,10,restock
+2025-09-28,PAN-003,Cooking Oil 1L,Pantry,weekend,no,520,7,46,20,33,10400,11,ok
+2025-09-29,DAI-001,Whole Milk 1L,Dairy,weekday,no,290,10,60,25,45,7250,18,ok
+2025-09-29,DAI-002,Plain Yogurt 500g,Dairy,weekday,no,230,33,0,13,20,2990,12,ok
+2025-09-29,DAI-003,Cheddar Cheese 200g,Dairy,weekday,no,460,10,0,8,2,3680,8,restock
+2025-09-29,BAK-001,White Bread 500g,Bakery,weekday,yes,162,0,65,26,39,4212,15,ok
+2025-09-29,BAK-002,Whole Wheat Bread 500g,Bakery,weekday,no,220,0,56,14,42,3080,12,ok
+2025-09-29,BAK-003,Burger Buns 6 Pack,Bakery,weekday,no,260,11,0,6,5,1560,9,restock
+2025-09-29,PRO-001,Bananas 1kg,Produce,weekday,no,300,16,0,16,0,4800,14,restock
+2025-09-29,PRO-002,Tomatoes 1kg,Produce,weekday,no,200,40,33,26,47,5200,16,ok
+2025-09-29,PRO-003,Potatoes 1kg,Produce,weekday,no,130,53,0,27,26,3510,18,ok
+2025-09-29,PAN-001,Basmati Rice 1kg,Pantry,weekday,no,390,10,37,7,40,2730,10,ok
+2025-09-29,PAN-002,Red Lentils 500g,Pantry,weekday,no,240,4,40,14,30,3360,10,ok
+2025-09-29,PAN-003,Cooking Oil 1L,Pantry,weekday,no,520,33,0,17,16,8840,11,ok

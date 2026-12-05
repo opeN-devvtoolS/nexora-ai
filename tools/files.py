@@ -32,7 +32,7 @@ def read_file(filename):
 
             with open(path, "r", encoding="utf-8") as file:
 
-                return file.read()[:5000]
+                return file.read(6000)
 
     return "File not found"
 
